@@ -1,9 +1,16 @@
-# GoAwayDay 2027: overdracht voor Erik en Benno
+# GoAwayDay 2027: nieuwe editie en ideeënarchief
 
-## Doel
+## Nieuwe richting (1 december 2026)
+2027 begint opnieuw: tien weken spinnen op basis van antwoorden op willekeurige multiplechoicevragen. Vragen en spelregels bouwen Erik en Benno samen. De donkere vormgeving met warme accenten en grote jaartallen is goedgekeurd.
+
+De nieuwe startpagina staat op /2027, de jaarkeuze op /edities. Startdatum, vragen, spinritme, invloed van de antwoorden en speluitkomst zijn nog niet uitgewerkt. De tien weekvakken zijn een ontwerp-overzicht; het spel werkt of draait nog niet.
+
+Het bestaande ideeënbord /ideeen-2027 is beschikbaar voor notities. /preview-2027 bewaart het eerdere Sicilië-idee. Onderstaande reisinformatie is uitsluitend archief/inspiratie en legt geen spelregels, bestemming of reisdata voor de nieuwe editie vast.
+
+## Eerder reisidee (archief)
 Een reis van zaterdag 2 t/m woensdag 6 oktober 2027. WO2-bezoeken zijn hoofdzaak, met drie fietsdagen van maximaal 50 km per dag, slapen in stadjes en 's avonds een biertje. Snorkelen is bijzaak.
 
-## Huidig voorstel: Sicilië / Operation Husky
+## Eerder uitgewerkt idee: Sicilië / Operation Husky
 - Zaterdag: Schiphol → Catania. Vast bezoek aan Museo Storico dello Sbarco in Sicilia 1943 (Le Ciminiere); plan 1,5–2 uur. Daarna transfer naar Gela en overnachten.
 - Zondag: e-bikes ontvangen in Gela, circa 35–40 km naar Scoglitti. Ponte Dirillo, landingskust; Biazza Ridge alleen indien passend binnen de afstand of apart vervoer.
 - Maandag: circa 25–30 km via Punta Braccetto / Canalotti, Punta Secca en Caucana naar Marina di Ragusa. Twee snorkelmomenten, afhankelijk van zeecondities.

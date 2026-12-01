@@ -1,8 +1,12 @@
 Hey Benno!
 
-Zullen we de GoAwayDay-editie voor 2027 samen uitwerken? We mikken op 2–6 oktober 2027: WO2, drie fietsdagen, mooie stadjes, biertjes en waar mogelijk even snorkelen.
+Zullen we de GoAwayDay-editie voor 2027 samen uitwerken? We beginnen helemaal opnieuw: tien weken spinnen op basis van antwoorden op willekeurige multiplechoicevragen. De vragen en spelregels gaan we samen bouwen.
 
-Sicilië / Operation Husky is alvast uitgewerkt:
+Onze nieuwe startpagina:
+https://go-away-day.vercel.app/2027
+Alle edities:
+https://go-away-day.vercel.app/edities
+Sicilië blijft als eerder idee bewaard:
 https://go-away-day.vercel.app/preview-2027
 Ideeën kunnen hier:
 https://go-away-day.vercel.app/ideeen-2027
@@ -14,7 +18,7 @@ https://github.com/erikplantenga/go-away-day/blob/main/CONTRIBUTING.md
 De inhoudelijke overdracht:
 https://github.com/erikplantenga/go-away-day/blob/main/docs/2027-HANDOVER.md
 
-Stuur me je GitHub-gebruikersnaam en het e-mailadres van je ChatGPT-account. Je krijgt dan een uitnodiging voor deze repository en apart voor het ChatGPT-project. Zodra je die accepteert, kun je daar meewerken. Gebruik je eigen accounts en koppel GitHub zelf aan Codex of Cursor.
+Ik voeg je toe via je GitHub-account benno500 en nodig je apart uit voor het ChatGPT-project. Zodra je de uitnodigingen ontvangt en accepteert, kun je daar meewerken. Gebruik je eigen accounts en koppel GitHub zelf aan Codex of Cursor.
 
 We mogen allebei wijzigingen uploaden en samenvoegen. Per wijziging gebruiken we een eigen branch en pull request, zodat we elkaar niet overschrijven. De eerste keer controleren we ook samen of jouw wijziging via Vercel live komt.
 
