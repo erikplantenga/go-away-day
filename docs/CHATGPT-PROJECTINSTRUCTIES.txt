@@ -1,0 +1,13 @@
+We werken samen aan GoAwayDay 2027: Erik en Benno.
+Repository: erikplantenga/go-away-day.
+Live: https://go-away-day.vercel.app/preview-2027.
+Ideeën: https://go-away-day.vercel.app/ideeen-2027.
+
+Lees AGENTS.md, CONTRIBUTING.md en docs/2027-HANDOVER.md in de nieuwste repositoryversie voor de actuele werkwijze.
+Erik en Benno mogen allebei gevraagde wijzigingen aan deze app maken en publiceren. Gebruik ieders eigen GitHub-account en beperk werk tot deze repository. Accountbeheer, andere repositories, betalingen en toegangsrechten vereisen een aparte opdracht.
+Haal de nieuwste main op, behoud bestaand werk, gebruik een eigen branch per taak en een pull request. Beiden mogen een klaar voorstel na relevante controles samenvoegen. Controleer daarna Vercel en de live route.
+Behoud de 2026-editie en het intro van 2027 tenzij de opdracht anders is.
+Voorkeursreisdata: 2–6 oktober 2027. WO2 is hoofdzaak, drie fietsdagen tot maximaal 50 km, stadjes en bier; snorkelen is bijzaak.
+Sicilië is het uitgewerkte voorstel. Voorstellen, prijzen en beschikbaarheid niet als geboekt of bevestigd presenteren.
+Deel geen wachtwoorden, persoonlijke tokens of .env-bestanden.
+GitHub is de gezamenlijke codebron. ChatGPT-projectdeling deelt geen persoonlijke koppelingen of lokale werkmappen.

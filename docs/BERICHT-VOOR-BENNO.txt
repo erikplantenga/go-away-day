@@ -1,0 +1,23 @@
+Hey Benno!
+
+Zullen we de GoAwayDay-editie voor 2027 samen uitwerken? We mikken op 2–6 oktober 2027: WO2, drie fietsdagen, mooie stadjes, biertjes en waar mogelijk even snorkelen.
+
+Sicilië / Operation Husky is alvast uitgewerkt:
+https://go-away-day.vercel.app/preview-2027
+Ideeën kunnen hier:
+https://go-away-day.vercel.app/ideeen-2027
+
+De code staat hier:
+https://github.com/erikplantenga/go-away-day
+Je startgids:
+https://github.com/erikplantenga/go-away-day/blob/main/CONTRIBUTING.md
+De inhoudelijke overdracht:
+https://github.com/erikplantenga/go-away-day/blob/main/docs/2027-HANDOVER.md
+
+Stuur me je GitHub-gebruikersnaam en het e-mailadres van je ChatGPT-account. Je krijgt dan een uitnodiging voor deze repository en apart voor het ChatGPT-project. Zodra je die accepteert, kun je daar meewerken. Gebruik je eigen accounts en koppel GitHub zelf aan Codex of Cursor.
+
+We mogen allebei wijzigingen uploaden en samenvoegen. Per wijziging gebruiken we een eigen branch en pull request, zodat we elkaar niet overschrijven. De eerste keer controleren we ook samen of jouw wijziging via Vercel live komt.
+
+De GitHub-uitnodiging is alleen voor GoAwayDay; mijn andere repositories en accountbeheer vallen daarbuiten. Vluchten, hotels en fietsen zijn nog niet geboekt.
+
+Groet, Erik

@@ -35,3 +35,17 @@ Testlink: `https://JOUW-PROJECT.vercel.app/erik?preview=echt`
 ---
 
 **Testen andere fase:** in `.env.local`: `NEXT_PUBLIC_PHASE_OVERRIDE=city_input` (of `wegstreep`, `fruitautomaat`, `finale`).
+
+---
+
+## Samenwerken aan de editie 2027
+
+Erik en Benno kunnen vanuit eigen accounts aan GoAwayDay werken.
+
+- [Startgids en toegang](CONTRIBUTING.md)
+- [2027-overdracht en openstaande keuzes](docs/2027-HANDOVER.md)
+- [Bericht voor Benno](docs/BERICHT-VOOR-BENNO.txt)
+- [Instructies voor het gedeelde ChatGPT-project](docs/CHATGPT-PROJECTINSTRUCTIES.txt)
+- [Live 2027-preview](https://go-away-day.vercel.app/preview-2027)
+
+Er is een automatische TypeScript-controle voor pull requests en main. Technische toegang voor Benno wordt apart ingesteld via GitHub-collaborators en ChatGPT-projectdeling; documentatie verleent die toegang niet.
