@@ -10,3 +10,8 @@
 .signature b{font-weight:400;color:#eab486;margin:0 8px}
 @media(max-width:640px){.section{grid-template-columns:1fr;gap:28px;padding:32px 0}.photo{max-width:390px;width:100%;margin:auto}.copy h2{font-size:34px;letter-spacing:-1px}.eyebrow{font-size:7px;margin-bottom:16px}.signature{margin-top:24px}.copy{padding-bottom:10px}}
 @media(max-width:350px){.copy h2{font-size:30px}}
+
+.textOnly{grid-template-columns:1fr;padding:48px clamp(24px,5vw,64px);margin:0 0 40px;border:1px solid #ffffff20;border-radius:6px;background:radial-gradient(ellipse at right top,#69855722,transparent 70%),#172c2a}
+.textOnly .copy{max-width:900px}.textOnly .copy h2{font-size:clamp(30px,4.2vw,55px)}
+@media(max-width:640px){.textOnly{padding:30px 24px;margin-bottom:30px}.textOnly .copy{padding-bottom:0}.textOnly .copy h2{font-size:34px}}
+@media(max-width:350px){.textOnly .copy h2{font-size:30px}}
