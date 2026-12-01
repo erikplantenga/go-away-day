@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EditionPhoto } from "./EditionPhoto";
 import styles from "./EditionLanding.module.css";
 
 function Arrow() { return <span className={styles.arrow} aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M4 16 16 4M4 4h12v12" stroke="currentColor" strokeWidth="1.3" /></svg></span>; }
@@ -26,6 +27,7 @@ export function Edition2027Home() {
       </div>
       <div className={styles.heroArt}><span className={styles.artYear}>2027</span><Orbit /><div className={styles.artCaption}><span>DE WERELD LIGT OPEN</span><span>DE UITKOMST NOG OOK</span></div></div>
     </section>
+    <EditionPhoto src={`${process.env.GITHUB_PAGES === "true" ? process.env.BASE_PATH ?? "" : ""}/images/2027-goat-bar.jpg`} />
     <section className={styles.principles} aria-label="Het nieuwe idee voor 2027">
       <div><span>01 / DE VRAGEN</span><h2>Willekeurig gekozen</h2><p>Multiplechoicevragen vormen de basis. Welke vragen erin komen, bouwen we samen.</p></div>
       <div><span>02 / DE ANTWOORDEN</span><h2>Jullie bepalen mee</h2><p>De antwoorden geven input aan het spel. Hoe dat precies werkt, ontwerpen we samen.</p></div>
