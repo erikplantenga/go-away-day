@@ -1,0 +1,12 @@
+.section{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(28px,6vw,80px);padding:56px 0;border-top:1px solid #ffffff1a}
+.photo{position:relative;margin:0;border:1px solid #ffffff26;border-radius:6px;overflow:hidden;background:#14272a}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}
+.photo figcaption{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;gap:12px;padding:35px 20px 17px;background:linear-gradient(transparent,#071419cc);color:#e4e6d9;font:8px/1.6 var(--font-geist-mono),monospace;letter-spacing:1.2px}
+.photo figcaption span{color:#eab486}
+.copy{max-width:530px}.eyebrow{font:8px/1.8 var(--font-geist-mono),monospace;letter-spacing:1.5px;color:#eab486;margin:0 0 24px}
+.copy h2{font-size:clamp(30px,3.8vw,52px);font-weight:400;line-height:1.2;letter-spacing:-1.6px;color:#f2eee5;margin:0}
+.copy em{font-family:Georgia,serif;font-weight:400;color:#eab486}
+.signature{display:block;font:10px/1.5 var(--font-geist-mono),monospace;letter-spacing:2px;color:#a8b8b2;margin-top:30px}
+.signature b{font-weight:400;color:#eab486;margin:0 8px}
+@media(max-width:640px){.section{grid-template-columns:1fr;gap:28px;padding:32px 0}.photo{max-width:390px;width:100%;margin:auto}.copy h2{font-size:34px;letter-spacing:-1px}.eyebrow{font-size:7px;margin-bottom:16px}.signature{margin-top:24px}.copy{padding-bottom:10px}}
+@media(max-width:350px){.copy h2{font-size:30px}}

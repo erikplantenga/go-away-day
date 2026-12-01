@@ -1,0 +1,14 @@
+# Lokale Codex-opdracht: originele foto toevoegen
+Werk op de MacBook van Erik, met lokale bestandstoegang.
+Repository: erikplantenga/go-away-day.
+Bestaande branch: erik/2027-goat-photo.
+De fotosectie en de exacte tekst staan al op deze branch. Niet opnieuw maken.
+
+1. Lees AGENTS.md en behoud aanwezig werk. Zoek in de door Erik geselecteerde map Bureaublad/go away day naar IMG_5491, ongeacht hoofdletters en extensie. Open de foto ter controle: de aangeleverde foto toont een persoon voor het GOAT Bar-bord.
+2. Gebruik de bestaande checkout als origin klopt. Anders clone in een aparte map. Fetch de branch erik/2027-goat-photo en check die uit zonder lokaal werk te overschrijven.
+3. Voeg het echte bestand toe als public/images/2027-goat-bar.jpg. Converteer HEIC/PNG indien nodig met een Mac-tool naar JPEG. Behoud de foto, juiste oriëntatie, het gezicht en het bord; niet genereren of bijsnijden. Laat het origineel op het bureaublad ongemoeid. Optimaliseer alleen als webbestand indien nodig.
+4. npm ci, npx next typegen, npx tsc --noEmit. Controleer /2027 op mobiel en desktop met de echte foto: correct laden, portret volledig zichtbaar, geen overloop; tekst 'Vanaf nu gaan we samenwerken aan onze volgende editie.'.
+5. Commit de foto en eventuele noodzakelijke fixes op dezelfde branch en push met Eriks eigen GitHub-koppeling. Geen force push. Geen persoonlijke tokens kopiëren of toevoegen. Bij ontbrekende login: gebruik de normale GitHub-aanmeldflow en vermeld de vereiste gebruikersactie.
+6. Werk het bestaande concept-pull-request van deze branch bij met de controles, markeer klaar en voeg samen zodra relevante checks slagen. Verifieer daarna Vercel en https://go-away-day.vercel.app/2027. Claim niet dat de foto live staat zonder die controle.
+
+Cloudvoorbereiding: het originele fotobestand was niet beschikbaar in de cloud. De branch bevat daarom alleen de fotosectie en deze overdracht, niet de foto. Niet samenvoegen zolang het JPEG-bestand ontbreekt.
