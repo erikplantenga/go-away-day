@@ -25,6 +25,9 @@ Avondvoorstellen: La Mandragola da Tino (Gela), Bar del Porto of CLAD indien sei
 Normandië kennen jullie al. Sicilië is het uitgewerkte voorstel, geen definitief geboekte bestemming.
 
 ## Waar wijzigen?
+- app/edities/page.tsx: hoofdpagina met jaarkeuze; 2026 blijft op het bestaande hoofdadres.
+- app/2027/page.tsx: eigen startpagina voor de gezamenlijke 2027-editie.
+- components/EditionLanding.tsx en EditionLanding.module.css: gedeelde vormgeving van de twee nieuwe startpagina's.
 - components/GlobeScene2027.tsx: intro, wereldbol, vlucht, stem en geluid.
 - components/PossibleDestination2027.tsx: routeweergave en kaarten met bezoeken/verhuur.
 - lib/possibleDestination2027.ts: volgorde, afstanden, dagteksten en kaartpunten.

@@ -47,5 +47,7 @@ Erik en Benno kunnen vanuit eigen accounts aan GoAwayDay werken.
 - [Bericht voor Benno](docs/BERICHT-VOOR-BENNO.txt)
 - [Instructies voor het gedeelde ChatGPT-project](docs/CHATGPT-PROJECTINSTRUCTIES.txt)
 - [Live 2027-preview](https://go-away-day.vercel.app/preview-2027)
+- [Alle edities](https://go-away-day.vercel.app/edities)
+- [Startpagina editie 2027](https://go-away-day.vercel.app/2027)
 
 Er is een automatische TypeScript-controle voor pull requests en main. Technische toegang voor Benno wordt apart ingesteld via GitHub-collaborators en ChatGPT-projectdeling; documentatie verleent die toegang niet.
