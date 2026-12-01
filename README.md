@@ -40,7 +40,7 @@ Testlink: `https://JOUW-PROJECT.vercel.app/erik?preview=echt`
 
 ## Samenwerken aan de editie 2027
 
-Erik en Benno kunnen vanuit eigen accounts aan GoAwayDay werken.
+Erik en Benno kunnen vanuit eigen accounts aan GoAwayDay werken. De editie 2027 begint opnieuw: tien weken spinnen op basis van antwoorden op willekeurige multiplechoicevragen. Vragen en spelregels bouwen we samen; eerdere reisplannen blijven alleen als ideeën bewaard.
 
 - [Startgids en toegang](CONTRIBUTING.md)
 - [2027-overdracht en openstaande keuzes](docs/2027-HANDOVER.md)

@@ -3,7 +3,7 @@ import { Edition2027Home } from "@/components/EditionLanding";
 
 export const metadata: Metadata = {
   title: "Editie 2027 | Go Away Day",
-  description: "Samen plannen Erik en Benno hun volgende avontuur: 2–6 oktober 2027. WO2, fietsen, stadjes en een goed biertje.",
+  description: "Een nieuwe editie voor Erik en Benno: tien weken spinnen op basis van antwoorden op willekeurige multiplechoicevragen. Het spel bouwen we samen.",
 };
 
 export default function Edition2027Page() {

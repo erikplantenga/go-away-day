@@ -18,9 +18,13 @@
 - Een fout in de bestaande GitHub Pages-export is apart van Vercel; meld het verschil.
 - Documentatiewijzigingen vragen geen nieuwe app-tests tenzij ze gedrag of configuratie beïnvloeden.
 
-## 2027
-- Houd de bestaande 2026-editie werkend.
-- Intro en stem: Possible destination. Zoefgeluid stopt tegelijk met de aarde.
-- Voorkeursdata: 2 t/m 6 oktober 2027. WO2 heeft prioriteit, maximaal 50 km fietsen per dag; snorkelen is bijzaak.
-- Houd voorstellen herkenbaar als voorstellen. Geen vluchten, hotelkamers, huurafspraken of 2027-prijzen als geboekt of bevestigd presenteren zonder bewijs.
+## 2027: nieuwe editie
+- /edities is de jaarkeuze; /2027 is een volledig nieuwe editie. Houd de bestaande 2026-editie werkend.
+- Behoud de goedgekeurde donkere vormgeving, warme accenten en grote jaartallen.
+- Nieuw uitgangspunt: tien weken spinnen op basis van antwoorden op willekeurige multiplechoicevragen. De vragen en spelregels bouwen Erik en Benno samen.
+- Verzin geen vaststaande vragen, puntentelling, spinritme, startdatum, afvallers of winnaar. Bouw spelmechaniek pas op basis van afgesproken regels.
+- De eerdere Sicilië-reis en andere reisinput zijn uitsluitend ideeën/archief, geen basis of bevestigde bestemming van het nieuwe spel.
+- /preview-2027 bewaart het eerdere idee inclusief intro; /ideeen-2027 is het bestaande ideeënbord. Presenteer die preview niet als het nieuwe spel.
+- Het oude intro zegt Possible destination; het zoefgeluid stopt tegelijk met de aarde. Behoud dit in het archief tenzij anders gevraagd.
+- Presenteer voorstellen, beschikbaarheid en prijzen nooit als geboekt of bevestigd zonder bewijs.
 - Commit geen wachtwoorden, persoonlijke toegangstokens of .env-bestanden.
