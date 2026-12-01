@@ -19,34 +19,48 @@ export function Edition2027Home() {
     <Header edition />
     <section className={styles.planningHero}>
       <div className={styles.heroCopy}>
-        <p className={styles.eyebrow}><span /> EDITIE 2027 · EEN NIEUW BEGIN</p>
+        <p className={styles.eyebrow}><span /> EDITIE 2027 · TIEN BESTEMMINGEN, ÉÉN AVONTUUR</p>
         <h1>Tien weken.<br /><em>Alle kanten op.</em></h1>
-        <p className={styles.heroDescription}>Willekeurige multiplechoicevragen. Jullie antwoorden. En tien weken lang spinnen. De vragen en het spel bouwen we samen, vanaf het begin.</p>
-        <div className={styles.heroButtons}><Link href="/ideeen-2027" className={styles.primary}>Deel een spelidee <Arrow /></Link><a href="#het-spel" className={styles.secondary}>Dit gaan we bouwen <span aria-hidden="true">↓</span></a></div>
-        <div className={styles.travelDate}><Arrow /><div>Erik & Benno · samen aan zet<small>HET NIEUWE SPEL IS NOG IN ONTWIKKELING</small></div></div>
+        <p className={styles.heroDescription}>Vijf bestemmingen van Erik. Vijf van Benno. Geheim voor elkaar. Met dagelijkse multiplechoicevragen ontdekken we wat we allebei zoeken. Elke week laat AI een bestemming afvallen. Tot ons volgende avontuur overblijft.</p>
+        <div className={styles.heroButtons}><a href="#het-spel" className={styles.primary}>Zo werkt het idee <Arrow /></a><Link href="/ideeen-2027" className={styles.secondary}>Denk mee <span aria-hidden="true">+</span></Link></div>
+        <div className={styles.travelDate}><Arrow /><div>8 óf 9 t/m 12 oktober 2027<small>ONZE REIS · DE VERTREKDAG KIEZEN WE NOG</small></div></div>
       </div>
-      <div className={styles.heroArt}><span className={styles.artYear}>2027</span><Orbit /><div className={styles.artCaption}><span>DE WERELD LIGT OPEN</span><span>DE UITKOMST NOG OOK</span></div></div>
+      <div className={styles.heroArt}><span className={styles.artYear}>2027</span><Orbit /><div className={styles.artCaption}><span>JULLIE ANTWOORDEN GEVEN RICHTING</span><span>DE BESTEMMING BLIJFT EEN VERRASSING</span></div></div>
     </section>
     <EditionPhoto src={`${process.env.GITHUB_PAGES === "true" ? process.env.BASE_PATH ?? "" : ""}/images/2027-goat-bar.jpg`} />
-    <section className={styles.principles} aria-label="Het nieuwe idee voor 2027">
-      <div><span>01 / DE VRAGEN</span><h2>Willekeurig gekozen</h2><p>Multiplechoicevragen vormen de basis. Welke vragen erin komen, bouwen we samen.</p></div>
-      <div><span>02 / DE ANTWOORDEN</span><h2>Jullie bepalen mee</h2><p>De antwoorden geven input aan het spel. Hoe dat precies werkt, ontwerpen we samen.</p></div>
-      <div><span>03 / HET SPINNEN</span><h2>Tien weken spanning</h2><p>Tien weken lang spinnen. Het ritme en de regels leggen we samen vast.</p></div>
+    <section className={styles.principles} aria-label="Het spelconcept voor 2027">
+      <div><span>01 / GEHEIM INLEVEREN</span><h2>Vijf van jou. Vijf van mij.</h2><p>We leveren ieder vijf bestemmingen in. Je ziet je eigen keuzes, maar niet die van de ander. Samen vormen ze het vertrekpunt van het spel.</p></div>
+      <div><span>02 / ELKE DAG KIEZEN</span><h2>Wat past bij ons allebei?</h2><p>Vanaf week één krijgen we dagelijks een aantal willekeurige stellingen met multiplechoice-antwoorden. Die beantwoorden we ieder vanuit onszelf.</p></div>
+      <div><span>03 / DE WEKELIJKSE ONTHULLING</span><h2>AI streept er één weg.</h2><p>Aan het einde van een afvalweek beoordeelt AI de antwoorden van ons samen. Eén bestemming valt af en wordt onthuld. De rest blijft geheim.</p></div>
     </section>
     <section className={styles.planSection} id="het-spel">
-      <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>HET SPEL VOOR 2027</p><h2>Een leeg canvas. Een goed begin.</h2></div><span>Samen ontwerpen. Samen bouwen.</span></div>
-      <div className={styles.weeks} aria-label="Tien geplande spelweken, nog niet gestart">{Array.from({ length: 10 }, (_, i) => <div key={i}><span>WEEK</span><strong>{String(i + 1).padStart(2, "0")}</strong><span>NOG TE BOUWEN</span></div>)}</div>
+      <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>HET VOORSTEL VOOR 2027</p><h2>Elke week een stap dichterbij.</h2></div><span>Van tien geheime keuzes naar één reis.</span></div>
+      <div className={styles.weeks} aria-label="Voorstel: negen afvalrondes en een finale in week tien">{Array.from({ length: 10 }, (_, i) => <div key={i}><span>WEEK</span><strong>{String(i + 1).padStart(2, "0")}</strong><span>{i === 9 ? "FINALE" : `${9 - i} OVER`}</span></div>)}</div>
+      <p className={styles.roundNote}><strong>Negen afvalrondes, een finale in week tien.</strong> Met tien verschillende bestemmingen blijft er na negen afvallers één over. Daarom stellen we voor om de tiende week te gebruiken voor de grote finale. Dit stemmen we nog samen af.</p>
       <div className={styles.planGrid}>
         <div className={styles.proposal}>
-          <span className={styles.proposalTop}><span className={styles.tag}>DIT STAAT ALS IDEE</span><Arrow /></span>
-          <span className={styles.proposalLocation}>VRAGEN → ANTWOORDEN → SPINNEN</span><h3>De basis is er.</h3>
-          <p>Een volledig nieuwe editie met tien weken spinnen op basis van antwoorden op willekeurige multiplechoicevragen.</p>
-          <span className={styles.proposalRoute}>10 WEKEN <i>·</i> MULTIPLECHOICE <i>·</i> SAMEN GEBOUWD</span>
-          <p className={styles.gameStatus}>Het spel is nog niet gestart. Er zijn nog geen spelvragen, spins of uitkomsten vastgelegd.</p>
+          <span className={styles.proposalTop}><span className={styles.tag}>HET SPELCONCEPT</span><Arrow /></span>
+          <span className={styles.proposalLocation}>STELLINGEN → ANTWOORDEN → EEN AFVALLER</span><h3>De reis begint bij ons.</h3>
+          <p>Wat we leuk vinden, waar we nieuwsgierig naar zijn en hoe we willen reizen: onze antwoorden geven AI richting. De bestemming die daar volgens de afgesproken spelregels het minst goed bij past, valt af.</p>
+          <p>Bij de onthulling zien we welke bestemming verdwijnt, met een korte uitleg. Zo groeit de spanning, week na week.</p>
+          <span className={styles.proposalRoute}>2 SPELERS <i>·</i> IEDER 5 BESTEMMINGEN <i>·</i> 1 UITKOMST</span>
+          <p className={styles.gameStatus}>Dit is de beschrijving van het spel dat we gaan bouwen. De geheime invoer, dagelijkse vragen en AI-afvalrondes werken nog niet.</p>
         </div>
-        <div className={styles.ideasCard}><span className={styles.ideasIcon} aria-hidden="true"><Arrow /></span><p className={styles.eyebrow}>HIER BOUWEN WE SAMEN AAN</p><h3>Welke kant draaien we op?</h3><p>Wat vragen we? Hoe gebruiken we de antwoorden? En wanneer wordt er gespind? Die keuzes maken we samen.</p><Link href="/ideeen-2027">Naar het ideeënbord <Arrow /></Link><span className={styles.alternatives}>Verzamel hier ideeën voor de vragen en spelregels.</span></div>
+        <div className={styles.ideasCard}><span className={styles.ideasIcon} aria-hidden="true"><Arrow /></span><p className={styles.eyebrow}>DE VRAGEN BEDENKEN WE SAMEN</p><h3>Eerst een goed idee.</h3><p>Een leuke stelling, een betere spelregel of een verrassende onthulling? Zet het op het ideeënbord. Daar kunnen we nu al allebei ideeën toevoegen en beoordelen.</p><Link href="/ideeen-2027">Open het ideeënbord <Arrow /></Link><span className={styles.alternatives}>Een beoordeling is nog geen goedkeuring. De akkoord- en meldingsfunctie bouwen we als volgende stap.</span></div>
       </div>
-      <details className={styles.archive}><summary>Eerdere reisideeën <span aria-hidden="true">+</span></summary><p>Sicilië en de eerder besproken reizen blijven bewaard als inspiratie. Ze bepalen niet de bestemming of regels van deze nieuwe editie.</p><Link href="/preview-2027">Bekijk het eerdere Sicilië-idee <Arrow /></Link></details>
-    </section><Footer />
+    </section>
+    <section className={styles.buildSection} aria-labelledby="samen-bouwen">
+      <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>VOORSTEL · ZO BOUWEN WE SAMEN</p><h2 id="samen-bouwen">Om de beurt. Met elkaar.</h2></div><span>Van losse gedachte naar gezamenlijk besluit.</span></div>
+      <ol className={styles.workflow}>
+        <li><span>01 / VOORSTELLEN</span><h3>Jij hebt een idee.</h3><p>Erik of Benno voegt een stelling, functie of spelregel toe. Die staat klaar voor de ander.</p></li>
+        <li><span>02 / REAGEREN</span><h3>De ander denkt mee.</h3><p>Die krijgt een melding in de app en kan reageren, akkoord geven of een aanpassing vragen.</p></li>
+        <li><span>03 / SAMEN BESLISSEN</span><h3>Allebei achter het plan.</h3><p>Pas na akkoord van de ander is het idee goedgekeurd. Verandert het voorstel, dan kijken we er opnieuw naar.</p></li>
+        <li><span>04 / BOUWEN</span><h3>Een volgende stap vooruit.</h3><p>We pakken goedgekeurde ideeën om de beurt op. Na het bouwen testen we de wijziging en houden we bij wat klaar is.</p></li>
+      </ol>
+      <div className={styles.accountProposal}><div><p className={styles.eyebrow}>VOORSTEL · IEDER EEN EIGEN INLOG</p><h3>Erik is Erik. Benno is Benno.</h3></div><div><p>Voor het nieuwe spel stellen we een persoonlijke, tijdelijke inlogcode per e-mail voor. Daarmee herkennen we wie een idee plaatst, wie akkoord geeft en welke vijf bestemmingen van jou zijn.</p><p>Meldingen verschijnen eerst in de app: een nieuw voorstel, een reactie of een gevraagd akkoord. E-mail- of pushmeldingen kunnen we later toevoegen.</p><span>Het bestaande ideeënbord heeft al een eigen inlog. De nieuwe code-inlog, akkoordrondes en meldingen zijn nog te bouwen.</span></div></div>
+      <details className={styles.archive}><summary>Nog samen afspreken <span aria-hidden="true">+</span></summary><ul className={styles.openRules}><li>Wanneer starten de tien weken en welke vertrekmogelijkheid kiezen we: 8 of 9 oktober?</li><li>Hoeveel stellingen krijgen we per dag, en krijgen we allebei dezelfde set?</li><li>Hoe gaan we om met dubbele bestemmingen, ontbrekende antwoorden en een gelijke uitslag?</li><li>Welke criteria gebruikt AI, en gebruiken we week tien voor de finale?</li></ul></details>
+    </section>
+    <details className={styles.archive}><summary>Eerdere reisideeën <span aria-hidden="true">+</span></summary><p>Sicilië en de eerder besproken reizen blijven bewaard als inspiratie. Ze bepalen niet de bestemming of regels van deze nieuwe editie.</p><Link href="/preview-2027">Bekijk het eerdere Sicilië-idee <Arrow /></Link></details>
+    <Footer />
   </div></div>;
 }

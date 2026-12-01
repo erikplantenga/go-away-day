@@ -3,15 +3,20 @@ import { join } from "node:path";
 import styles from "./EditionPhoto.module.css";
 
 export function EditionPhoto({ src }: { src: string }) {
-  // Resolved during the static build; adding the real asset triggers its display on the next deployment.
-  const hasPhoto = existsSync(join(process.cwd(), "public", "images", "2027-goat-bar.jpg"));
-  return <section className={`${styles.section} ${hasPhoto ? "" : styles.textOnly}`} aria-labelledby="samenwerken-2027">
-    {hasPhoto && <figure className={styles.photo}>
-      {/* Keep the portrait framing so both the person and the GOAT Bar sign remain visible. */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={src} width={1368} height={1824} alt="Een vrolijk moment voor de GOAT Bar" loading="lazy" decoding="async" />
-      <figcaption>GO AWAY DAY <span>ERIK × BENNO</span></figcaption>
-    </figure>}
+  const imageDirectory = src.slice(0, src.lastIndexOf("/") + 1);
+  const photos = [
+    { file: "2027-goat-bar.jpg", src, width: 1368, height: 1824, alt: "Een vrolijk moment voor de GOAT Bar" },
+    { file: "2027-samen-op-pad.jpg", src: imageDirectory + "2027-samen-op-pad.jpg", width: 1200, height: 1600, alt: "Een feestelijk moment met een geheven arm" },
+  ].filter(photo => existsSync(join(process.cwd(), "public", "images", photo.file)));
+  return <section className={`${styles.section} ${photos.length ? "" : styles.textOnly}`} aria-labelledby="samenwerken-2027">
+    {photos.length > 0 && <div className={styles.gallery}>
+      {photos.map(photo => <figure className={styles.photo} key={photo.file}>
+        {/* Preserve the complete portrait framing. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" decoding="async" />
+        <figcaption>GO AWAY DAY <span>2027</span></figcaption>
+      </figure>)}
+    </div>}
     <div className={styles.copy}>
       <p className={styles.eyebrow}>EDITIE 2027 · SAMEN AAN ZET</p>
       <h2 id="samenwerken-2027">Vanaf nu gaan we <em>samenwerken</em> aan onze volgende editie.</h2>

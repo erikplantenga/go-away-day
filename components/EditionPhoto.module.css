@@ -15,3 +15,7 @@
 .textOnly .copy{max-width:900px}.textOnly .copy h2{font-size:clamp(30px,4.2vw,55px)}
 @media(max-width:640px){.textOnly{padding:30px 24px;margin-bottom:30px}.textOnly .copy{padding-bottom:0}.textOnly .copy h2{font-size:34px}}
 @media(max-width:350px){.textOnly .copy h2{font-size:30px}}
+
+.section:not(.textOnly){grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(25px,4vw,55px)}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:start}.gallery .photo{width:100%;margin:0}.gallery figcaption{font-size:7px;letter-spacing:.8px;padding:27px 12px 12px}
+@media(max-width:1000px){.section:not(.textOnly){grid-template-columns:1fr}.section:not(.textOnly) .copy{max-width:760px}.gallery{gap:20px}.gallery .photo{max-width:none}}
+@media(max-width:640px){.gallery{gap:12px}.gallery figcaption{font-size:6px;letter-spacing:.3px;padding:25px 8px 10px}.section:not(.textOnly){gap:26px}}

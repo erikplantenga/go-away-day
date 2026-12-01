@@ -1,9 +1,12 @@
 # GoAwayDay 2027: nieuwe editie en ideeënarchief
 
+## Actueel spelconcept
+Zie [2027-GAME-CONCEPT.md](2027-GAME-CONCEPT.md) voor de actuele spelopzet en voorgestelde samenwerking. De reis is nu gepland voor 8 of 9 t/m 12 oktober 2027; eerdere reisdata hieronder zijn alleen archief. Ieder levert vijf geheime bestemmingen in, dagelijkse multiplechoicestellingen leiden tot een wekelijkse AI-afvaller. Voorstel voor tien weken: negen afvalrondes en een finale.
+
 ## Nieuwe richting (1 december 2026)
 2027 begint opnieuw: tien weken spinnen op basis van antwoorden op willekeurige multiplechoicevragen. Vragen en spelregels bouwen Erik en Benno samen. De donkere vormgeving met warme accenten en grote jaartallen is goedgekeurd.
 
-De nieuwe startpagina staat op /2027, de jaarkeuze op /edities. Startdatum, vragen, spinritme, invloed van de antwoorden en speluitkomst zijn nog niet uitgewerkt. De tien weekvakken zijn een ontwerp-overzicht; het spel werkt of draait nog niet.
+De nieuwe startpagina staat op /2027, de jaarkeuze op /edities. Startdatum, concrete vragen, aantallen en invloed van de antwoorden zijn nog niet uitgewerkt. Het uitgangspunt is dagelijkse vragen en een wekelijkse afvaller. De tien weekvakken zijn een ontwerp-overzicht; het spel werkt of draait nog niet.
 
 Het bestaande ideeënbord /ideeen-2027 is beschikbaar voor notities. /preview-2027 bewaart het eerdere Sicilië-idee. Onderstaande reisinformatie is uitsluitend archief/inspiratie en legt geen spelregels, bestemming of reisdata voor de nieuwe editie vast.
 

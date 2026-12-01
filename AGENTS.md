@@ -21,8 +21,10 @@
 ## 2027: nieuwe editie
 - /edities is de jaarkeuze; /2027 is een volledig nieuwe editie. Houd de bestaande 2026-editie werkend.
 - Behoud de goedgekeurde donkere vormgeving, warme accenten en grote jaartallen.
-- Nieuw uitgangspunt: tien weken spinnen op basis van antwoorden op willekeurige multiplechoicevragen. De vragen en spelregels bouwen Erik en Benno samen.
-- Verzin geen vaststaande vragen, puntentelling, spinritme, startdatum, afvallers of winnaar. Bouw spelmechaniek pas op basis van afgesproken regels.
+- Het spel kiest de reisbestemming voor 8 of 9 t/m 12 oktober 2027. Erik en Benno leveren ieder vijf bestemmingen in, geheim voor de ander. Vanaf week één beantwoorden beiden dagelijks een aantal willekeurige multiplechoicestellingen. Aan het einde van iedere afvalweek elimineert AI op basis van de gezamenlijke antwoorden één bestemming en onthult die.
+- Met tien verschillende bestemmingen zijn negen afvalrondes mogelijk. Week tien als finale is een voorstel, nog samen te bevestigen. Startdatum, aantal vragen, dubbele bestemmingen en gelijkspelregels zijn nog open.
+- Samen bouwen: ideeën, akkoord door de ander, een melding in de app en persoonlijke code-inlog zijn voorgestelde uitbreidingen. Het huidige ideeënbord ondersteunt al eigen inlog, ideeën en beoordelingen; verkoop beoordelingen niet als akkoord of een aangekondigde functie als werkend.
+- Verzin geen vaststaande vragen, puntentelling, startdatum, afvallers of winnaar. Bouw spelmechaniek pas op basis van afgesproken regels. Geheimhouding wordt in de backend en autorisatie afgedwongen; lever geen complete kandidatenlijst aan de browser.
 - De eerdere Sicilië-reis en andere reisinput zijn uitsluitend ideeën/archief, geen basis of bevestigde bestemming van het nieuwe spel.
 - /preview-2027 bewaart het eerdere idee inclusief intro; /ideeen-2027 is het bestaande ideeënbord. Presenteer die preview niet als het nieuwe spel.
 - Het oude intro zegt Possible destination; het zoefgeluid stopt tegelijk met de aarde. Behoud dit in het archief tenzij anders gevraagd.
