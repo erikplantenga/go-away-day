@@ -55,6 +55,10 @@ export function LayoutWithOptionalHeader({
     sessionStorage.setItem("maltaEndPopupDismissed", "true");
   };
 
+  if (pathname === "/edities" || pathname === "/2027") {
+    return <main>{children}</main>;
+  }
+
   if (
     pathname === "/tussenstand-demo" ||
     pathname === "/bonus-demo" ||
